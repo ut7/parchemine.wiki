@@ -1,6 +1,7 @@
-Pour écrire de la doc ici, il faut : 
+# Pour ajouter ses propres découvertes dans cette page
 
-- se créer un compte sur github
-- envoyer un message à Raphaël en lui demandant l'accès à parchemine
+Il est nécessaire de :
 
-(les pull request sont les bienvenues)
+* se créer un compte sur github
+* envoyer son identifiant github à Raphaël
+ 
