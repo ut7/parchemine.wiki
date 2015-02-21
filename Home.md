@@ -2,15 +2,19 @@
 
 Ce wiki a pour objectif de rassembler les trouvailles de ceux qui explorent la programmation sur le seveur Gnancraft.
 
-## ce qu'il faut savoir
+## lancer une ligne de programme
 
-Pour lancer une commande
+Pour lancer une ligne de programme, ouvre le chat (touche "t"), et précède ta commande par "/js".
+Par exemple : `/js box(blocks.air)`.
+
+Dans les trouvailles, on ne précise pas qu'il faut ajouter "/js" au début de la ligne. Mais il faut le faire quand même !
 
 ## Quelques exemples
 
-    # transformer un bloc (celui qui est sous la souris) en pierre
-    box(blocks.stone)
+Transformer un bloc (celui qui est sous la souris) en pierre :
 `box(blocks.stone)`
+
+
 ## De la documentation (en anglais)
 
 Le module installé sur le serveur gnancraft est "Scriptcraft".
