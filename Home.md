@@ -11,8 +11,12 @@ Dans les trouvailles, on ne précise pas qu'il faut ajouter "/js" au début de l
 
 ## Quelques exemples
 
-Transformer un bloc (celui qui est sous la souris) en pierre :
-`box(blocks.stone)`
+Transformer un bloc (celui qui est sous la souris) en pierre :  
+`box(blocks.stone)`  
+ou
+`box(1)`
+
+Créer un bloc 
 
 
 ## De la documentation (en anglais)
