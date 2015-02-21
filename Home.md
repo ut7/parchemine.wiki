@@ -7,16 +7,19 @@ Ce wiki a pour objectif de rassembler les trouvailles de ceux qui explorent la p
 Pour lancer une ligne de programme, ouvre le chat (touche "t"), et précède ta commande par "/js".
 Par exemple : `/js box(blocks.air)`.
 
-Dans les trouvailles, on ne précise pas qu'il faut ajouter "/js" au début de la ligne. Mais il faut le faire quand même !
+Dans cette page, on ne précise pas "/js" au début de chaque ligne. Mais pour essayer une trouvaille, il faut penser à ajouter ce "/js" à chaque début de ligne.
 
-## Quelques exemples
+## Quelques exemples (à compléter)
 
 Transformer un bloc (celui qui est sous la souris) en pierre :  
-`box(blocks.stone)`  
-ou
-`box(1)`
+`box(blocks.stone)` ou `box(1)`
 
-Créer un bloc 
+Créer un bloc d'or au dessus du bloc sous  la souris :  
+`up(1).box(blocks.gold)`
+
+Créer un pavé en or de 3 blocs de large, 2 de haut, et 4 de profondeur :  
+`up(1).box(blocks.gold,3,2,4)`
+
 
 
 ## De la documentation (en anglais)
