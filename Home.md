@@ -20,7 +20,11 @@ Créer un bloc d'or au dessus du bloc sous  la souris :
 Créer un pavé en or de 3 blocs de large, 2 de haut, et 4 de profondeur :  
 `up(1).box(blocks.gold,3,2,4)`
 
+Faire un cube de tnt qui explose (8oskar8)  
+`box(blocks.redstone,2,1,2).up(1).box(blocks.tnt,2,2,2)`
 
+Faire un triangle  (8oskar8)  
+`up(1).prism(10,10)`
 
 ## De la documentation (en anglais)
 
